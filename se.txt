@@ -1,3 +1,3 @@
-<h1>Vi uppgraderar vår webbutik!</h1>
-<div>Vi förväntar oss att sidan är tillbaka <strong id='time'></strong></div>
+<h1>Vi uppgraderar våra lösningar!</h1>
+<div>Vi förväntar oss att sidorna är tillbaka<br><strong id='time'></strong></div>
 <div>Modino Team</div>
